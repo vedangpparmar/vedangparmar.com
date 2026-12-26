@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Vedang Parmar</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="description" content="Contact Vedang Parmar for speaking invitations, research collaborations and press.">
+  <meta name="author" content="Vedang Parmar">
+  <meta property="og:site_name" content="Vedang Parmar">
+  <meta property="og:title" content="Contact Vedang Parmar">
+  <meta property="og:description" content="Contact Vedang Parmar for speaking invitations, research collaborations and press.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://vedangparmar.com/contact/">
+  <meta property="og:url" content="https://vedangparmar.com/contact/">
+  <meta property="og:image" content="https://vedangparmar.com/assets/images/portrait-wide.jpg">
+  <meta property="og:image:alt" content="Vedang Parmar outside the Royal College of Music, London">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Vedang Parmar","description":"Contact Vedang Parmar for speaking invitations, research collaborations and press.","url":"https://vedangparmar.com/contact/","about":{"@type":"Person","@id":"https://vedangparmar.com/#vedang-parmar","name":"Vedang Parmar"},"author":{"@type":"Person","@id":"https://vedangparmar.com/#vedang-parmar","name":"Vedang Parmar"}}</script>
+  <link rel="preload" href="/assets/fonts/inter-tight-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=1798304582364">
+</head>
+<body class="">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="/">Vedang Parmar</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/teaching/">Teaching</a></li>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/contact/" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="page page-with-image">
+  <header class="page-header">
+    <h1 class="page-title">Contact</h1>
+    <p class="page-header-lead">For speaking, research and press enquiries.</p>
+  </header>
+  <div class="page-body">
+    <div class="prose">
+      <p>For speaking invitations, research collaborations and press, email <a href="mailto:vedang.parmar@rcm.ac.uk">vedang.parmar@rcm.ac.uk</a> or use the form below.</p>
+<p>For singing lessons and research consulting, please see <a href="/teaching/">Teaching</a>.</p>
+<form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contact-form">
+  <input type="hidden" name="access_key" value="9fd73605-e832-4ebd-b09f-28ebef0084da">
+  <input type="hidden" name="subject" value="New enquiry from your website">
+  <input type="hidden" name="from_name" value="Vedang Parmar website">
+  <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="field">
+    <label for="cf-name">Name</label>
+    <input id="cf-name" name="name" type="text" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="cf-email">Email</label>
+    <input id="cf-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="cf-topic">What is this about?</label>
+    <select id="cf-topic" name="topic" required>
+      <option value="" disabled selected>Choose one</option>
+      <option>Speaking or panel invitation</option>
+      <option>Research collaboration</option>
+      <option>Press or media</option>
+      <option>Something else</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="cf-message">Message</label>
+    <textarea id="cf-message" name="message" rows="6" required></textarea>
+  </div>
+  <button type="submit">Send message</button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+<script>
+  (() => {
+    const form = document.getElementById("contact-form");
+    const status = form.querySelector(".form-status");
+    const button = form.querySelector("button");
+    const want = new URLSearchParams(location.search).get("topic");
+    if (want) { for (const o of form.topic.options) { if (o.text.toLowerCase().replace(/\s+/g, "-") === want) { o.selected = true; } } }
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!form.access_key.value) { status.textContent = "The form isn't available right now. Please try again later."; return; }
+      button.disabled = true; status.textContent = "Sending…";
+      try {
+        const res = await fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+        const data = await res.json();
+        if (data.success) { form.reset(); status.textContent = "Thank you. Your message has been sent, and Vedang will reply by email."; }
+        else { status.textContent = "Your message couldn't be sent. Please try again in a moment."; }
+      } catch { status.textContent = "Your message couldn't be sent. Please check your connection and try again."; }
+      button.disabled = false;
+    });
+  })();
+</script>
+<p>You can also find Vedang on <a href="https://www.linkedin.com/in/VedangParmar/">LinkedIn</a> and <a href="https://www.instagram.com/vedangpparmar/">Instagram</a>.</p>
+
+    </div>
+    
+    <figure class="page-side-image is-natural"><img src="/assets/images/portrait-about.jpg" alt="Vedang Parmar seated in a courtyard in London" loading="lazy"></figure>
+    
+  </div>
+</article>
+
+  </main>
+
+  <footer class="colophon">
+    <p>© 2026 Vedang Parmar</p>
+    <ul>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a class="social" rel="me" href="https://www.linkedin.com/in/VedangParmar/" aria-label="Vedang Parmar on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+      <li><a class="social" rel="me" href="https://www.instagram.com/vedangpparmar/" aria-label="Vedang Parmar on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li>
+    </ul>
+  </footer>
+</body>
+</html>
